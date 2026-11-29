@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: © 2025 VEXXHOST, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2025.2@sha256:7c7fe2b67c9311dac8114399bef6a97b748ad4809ddccf3f249a9c635e0b381a AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2025.2@sha256:281120142a9aa6f56b8d40b082fbcaeabfb8b59613b0b2bc70622ae652a4514c AS build
 RUN --mount=type=bind,from=keystone,source=/,target=/src/keystone,readwrite <<EOF bash -xe
 uv pip install \
     --constraint /upper-constraints.txt \
@@ -9,7 +9,7 @@ uv pip install \
         keystone-keycloak-backend==0.5.0
 EOF
 
-FROM ghcr.io/vexxhost/python-base:2025.2@sha256:102921fca431100a7c5bb5505bec63a0c19ebe4a6fabd38e000feec139e9f3f9
+FROM ghcr.io/vexxhost/python-base:2025.2@sha256:543c6fa8d58f7adbb599c03f7f55dfb780c56ac665bd079487fef000a1a9af15
 RUN \
     groupadd -g 42424 keystone && \
     useradd -u 42424 -g 42424 -M -d /var/lib/keystone -s /usr/sbin/nologin -c "Keystone User" keystone && \
