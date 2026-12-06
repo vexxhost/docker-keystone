@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: © 2025 VEXXHOST, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:zed@sha256:f8c0eadf34aaedbfec2df16010993fab04cef0fa1b05f1f72dc5979162424eba AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:zed@sha256:6874646ff559e1de4680a861fc78accb1a9ad72cf4a69c3eedaf6878e37cde6e AS build
 RUN --mount=type=bind,from=keystone,source=/,target=/src/keystone,readwrite <<EOF bash -xe
 uv pip install \
     --constraint /upper-constraints.txt \
