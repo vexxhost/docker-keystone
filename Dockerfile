@@ -9,7 +9,7 @@ uv pip install \
         keystone-keycloak-backend==0.5.0
 EOF
 
-FROM ghcr.io/vexxhost/python-base:2025.1@sha256:8a2129cbda4db49a2c3a7fc7e4648aba77c52eb78f9c5a4b33fa29a01376d406
+FROM ghcr.io/vexxhost/python-base:2025.1@sha256:1f961ef601c20aff8644b1eb8c433486d9d345c1f081d311471197baf363c7ea
 RUN \
     groupadd -g 42424 keystone && \
     useradd -u 42424 -g 42424 -M -d /var/lib/keystone -s /usr/sbin/nologin -c "Keystone User" keystone && \
