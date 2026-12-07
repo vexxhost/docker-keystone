@@ -20,7 +20,7 @@ jobs:
       - uses: vexxhost/docker-atmosphere/.github/actions/checkout@476594ce80570ebdcfc741e272d94543ff8422fa # main
         with:
           repository: openstack/keystone
-          ref: 98b2c8dea5d5be7f30a17d9ee7fc629794b205ed # stable/2025.2
+          ref: 3f56f58802e3c94011bfd8540ab27cd959da7b32 # stable/2025.2
 
       - uses: vexxhost/docker-atmosphere/.github/actions/build-image@476594ce80570ebdcfc741e272d94543ff8422fa # main
         with:
